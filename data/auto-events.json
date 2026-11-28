@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "sources": [
     {
       "key": "science",
       "org": "국립중앙과학관",
       "ok": true,
       "kept": 1,
-      "read": 3
+      "read": 1
     }
   ],
   "events": [
@@ -38,7 +38,7 @@
       "org": "국립중앙과학관",
       "url": "https://www.science.go.kr/mps/0/bbs/163/moveBbsNttDetail.do?nttSn=50381",
       "source": "국립중앙과학관 (자동 수집)",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "residency": "제한 문구 없음(목록 기준, 신청 전 확인)",
       "auto": true,
       "firstSeen": "2026-11-28",
