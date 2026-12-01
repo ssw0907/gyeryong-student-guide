@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "sources": [
     {
       "key": "gyeryong-notice",
@@ -47,7 +47,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x79526b951b90>, "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x7bfeb45def50>, "
     },
     {
       "key": "cnnse-199",
@@ -57,7 +57,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x79526b965950>, "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x7bfeb46e4590>, "
     },
     {
       "key": "chungnam-notice",
@@ -104,7 +104,7 @@
       "url": "https://chsl.cne.go.kr/cop/bbs/selectBoardList.do?menuId=MNU_0000000000001002&bbsId=BBSMSTR_000000000121",
       "ok": true,
       "read": 25,
-      "kept": 13
+      "kept": 12
     },
     {
       "key": "cle",
@@ -112,8 +112,8 @@
       "region": "충남·계룡",
       "url": "http://cle.cne.go.kr/cop/bbs/selectBoardList.do?menuId=MNU_0000000000000181&bbsId=BBSMSTR_000000000003",
       "ok": true,
-      "read": 14,
-      "kept": 10
+      "read": 15,
+      "kept": 12
     },
     {
       "key": "cnbl",
@@ -132,7 +132,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x79526b617010>, "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x7bfeb413a610>, "
     },
     {
       "key": "cnall-middle",
@@ -142,7 +142,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x79526b614c90>, "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x7bfeb4183a10>, "
     },
     {
       "key": "cnall-notice",
@@ -152,7 +152,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x79526b662dd0>, "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x7bfeb419fad0>, "
     },
     {
       "key": "cnse",
@@ -162,7 +162,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 29초 안에 끝나지 않음"
+      "error": "TimeoutError: 32초 안에 끝나지 않음"
     },
     {
       "key": "cnstc",
@@ -346,6 +346,28 @@
     }
   ],
   "notices": [
+    {
+      "id": "cle-daa5c1e04724",
+      "title": "[안내] 2027년 평생학습동아리 모집",
+      "org": "충청남도교육청평생교육원",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-01",
+      "url": "http://cle.cne.go.kr/cop/bbs/selectBoardArticle.do?menuId=MNU_0000000000000181&bbsId=BBSMSTR_000000000003&nttNo=785084",
+      "firstSeen": "2026-12-02",
+      "grades": []
+    },
+    {
+      "id": "chungnam-gosi-c3b759d45187",
+      "title": "「충남도립대학교 지역성장 인재양성체계(앵커) 사업 운영 규정」공포",
+      "org": "충청남도청",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-01",
+      "url": "https://www.chungnam.go.kr/cnportal/province/province/view.do?nttId=2186952&menuNo=500487&pageIndex=1&cl1CdValue=&sdate=2025-12-02&edate=2026-12-02",
+      "firstSeen": "2026-12-02",
+      "grades": []
+    },
     {
       "id": "cnbl-4344d1d3f62e",
       "title": "연말 일일도서관 특별체험 참여자 모집",
@@ -2333,17 +2355,6 @@
       "firstSeen": "2026-11-03",
       "grades": [],
       "scope": ""
-    },
-    {
-      "id": "chsl-de9b6f19d694",
-      "title": "2026 학생연주단 단원 추가 모집 공고",
-      "org": "충청남도교육청학생교육문화원",
-      "region": "충남·계룡",
-      "scope": "충남 전체",
-      "date": "2026-06-04",
-      "url": "https://chsl.cne.go.kr/cop/bbs/selectBoardArticle.do?menuId=MNU_0000000000001002&bbsId=BBSMSTR_000000000121&nttNo=683461",
-      "firstSeen": "2026-11-03",
-      "grades": []
     }
   ]
 }
