@@ -13,7 +13,7 @@
       "org": "충남평생교육 강좌 신청",
       "ok": false,
       "kept": 1,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x72c303c18510>, "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x74a0a6213e10>, "
     },
     {
       "key": "gov24",
@@ -36,7 +36,7 @@
         "초5",
         "초6"
       ],
-      "content": "자동 수집한 항목입니다. 자세한 조건은 공식 링크에서 확인하세요. 모집 인원 13/15명 (대기 0/20명).",
+      "content": "자동 수집한 항목입니다. 자세한 조건은 공식 링크에서 확인하세요. 모집 인원 14/15명 (대기 0/20명).",
       "schedule": "2026.12.22",
       "place": "별쿠킹",
       "applyMethod": "별마루센터 누리집 신청 (선착순)",
@@ -54,7 +54,7 @@
       "stale": false,
       "auto": true,
       "firstSeen": "2026-12-10",
-      "changedOn": "2026-12-13"
+      "changedOn": "2026-12-16"
     },
     {
       "id": "auto-cnall-38949",
