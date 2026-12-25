@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "sources": [
     {
       "key": "gyeryong-notice",
@@ -9,8 +9,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "blocked": true,
-      "error": "robots.txt가 자동 수집을 허용하지 않음"
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='gyeryong.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='gyeryong.go.kr', port=443) at 0x7f5460d9d0d0>, 'C"
     },
     {
       "key": "gryouth-star",
@@ -47,7 +46,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x7fa3832c3990>, "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x7f545fbed5d0>, "
     },
     {
       "key": "cnnse-199",
@@ -57,25 +56,27 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x7fa3832e7290>, "
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x7f545fc3f290>, "
     },
     {
       "key": "chungnam-notice",
       "org": "충청남도청",
       "region": "충남·계룡",
       "url": "https://www.chungnam.go.kr/cnportal/bbs/B0000250/list.do?menuNo=500452",
-      "ok": true,
-      "read": 10,
-      "kept": 0
+      "ok": false,
+      "read": 0,
+      "kept": 0,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.chungnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chungnam.go.kr', port=443) at 0x7f545fc3d"
     },
     {
       "key": "chungnam-gosi",
       "org": "충청남도청",
       "region": "충남·계룡",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
-      "ok": true,
-      "read": 10,
-      "kept": 0
+      "ok": false,
+      "read": 0,
+      "kept": 0,
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.chungnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chungnam.go.kr', port=443) at 0x7f545fc3f"
     },
     {
       "key": "cne",
@@ -103,7 +104,7 @@
       "region": "충남·계룡",
       "url": "https://chsl.cne.go.kr/cop/bbs/selectBoardList.do?menuId=MNU_0000000000001002&bbsId=BBSMSTR_000000000121",
       "ok": true,
-      "read": 25,
+      "read": 26,
       "kept": 11
     },
     {
@@ -132,7 +133,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x7fa382f21550>, "
+      "error": "TimeoutError: 60초 안에 끝나지 않음"
     },
     {
       "key": "cnall-middle",
@@ -142,7 +143,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x7fa382f11010>, "
+      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
     },
     {
       "key": "cnall-notice",
@@ -152,7 +153,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnall.or.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnall.or.kr', port=443) at 0x7fa382f23e50>, "
+      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
     },
     {
       "key": "cnse",
@@ -162,7 +163,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 30초 안에 끝나지 않음"
+      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
     },
     {
       "key": "cnstc",
@@ -346,6 +347,17 @@
     }
   ],
   "notices": [
+    {
+      "id": "chsl-150842806d94",
+      "title": "2027 학생연주단 단원 선발 공고",
+      "org": "충청남도교육청학생교육문화원",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-24",
+      "url": "https://chsl.cne.go.kr/cop/bbs/selectBoardArticle.do?menuId=MNU_0000000000001002&bbsId=BBSMSTR_000000000121&nttNo=804565",
+      "firstSeen": "2026-12-25",
+      "grades": []
+    },
     {
       "id": "gryouth-star-1ac1c809e28d",
       "title": "2027 별마루 생일 이벤트 '너의 생일을 축하해' (2월 생일자 신청)",
@@ -2996,17 +3008,6 @@
       "date": "2026-07-07",
       "url": "https://www.cnstc.or.kr/main/board/read.action?q=8dfa4036c877bac36f333d4397c4f5bad5ce4bc59409853985801daa71dcc4455e429db6a9902972d36d876dba1e6339d8e4ca7cec222e058d5883b2bc037261",
       "firstSeen": "2026-11-18",
-      "grades": []
-    },
-    {
-      "id": "chsl-b308bea71531",
-      "title": "2026 학생연주단 여름방학 집중 수업 가정통신문",
-      "org": "충청남도교육청학생교육문화원",
-      "region": "충남·계룡",
-      "scope": "충남 전체",
-      "date": "2026-06-27",
-      "url": "https://chsl.cne.go.kr/cop/bbs/selectBoardArticle.do?menuId=MNU_0000000000001002&bbsId=BBSMSTR_000000000121&nttNo=699066",
-      "firstSeen": "2026-11-09",
       "grades": []
     }
   ]

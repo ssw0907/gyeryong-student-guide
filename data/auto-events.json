@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "sources": [
     {
       "key": "science",
       "org": "국립중앙과학관",
-      "ok": true,
+      "ok": false,
       "kept": 3,
-      "read": 3
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.science.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.science.go.kr', port=443) at 0x7fe674d84dd"
     }
   ],
   "events": [
