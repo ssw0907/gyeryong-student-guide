@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "sources": [
     {
       "key": "science",
       "org": "국립중앙과학관",
-      "ok": false,
+      "ok": true,
       "kept": 3,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.science.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.science.go.kr', port=443) at 0x7fe674d84dd"
+      "read": 3
     }
   ],
   "events": [
@@ -38,7 +38,7 @@
       "org": "국립중앙과학관",
       "url": "https://www.science.go.kr/mps/0/bbs/163/moveBbsNttDetail.do?nttSn=50412",
       "source": "국립중앙과학관 (자동 수집)",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "residency": "제한 문구 없음(목록 기준, 신청 전 확인)",
       "auto": true,
       "firstSeen": "2026-12-24",
@@ -74,7 +74,7 @@
       "org": "국립중앙과학관",
       "url": "https://www.science.go.kr/mps/0/bbs/163/moveBbsNttDetail.do?nttSn=50388",
       "source": "국립중앙과학관 (자동 수집)",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "residency": "제한 문구 없음(목록 기준, 신청 전 확인)",
       "auto": true,
       "firstSeen": "2026-12-04",
@@ -104,7 +104,7 @@
       "org": "국립중앙과학관",
       "url": "https://www.science.go.kr/mps/0/bbs/163/moveBbsNttDetail.do?nttSn=50382",
       "source": "국립중앙과학관 (자동 수집)",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-26",
       "residency": "제한 문구 없음(목록 기준, 신청 전 확인)",
       "auto": true,
       "firstSeen": "2026-12-02",

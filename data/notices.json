@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "sources": [
     {
       "key": "gyeryong-notice",
@@ -9,7 +9,8 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='gyeryong.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='gyeryong.go.kr', port=443) at 0x7f5460d9d0d0>, 'C"
+      "blocked": true,
+      "error": "robots.txt가 자동 수집을 허용하지 않음"
     },
     {
       "key": "gryouth-star",
@@ -43,40 +44,36 @@
       "org": "충청남도논산계룡교육지원청",
       "region": "충남·계룡",
       "url": "https://www.cnnse.go.kr/home/board/brdList.do?menu_cd=000040",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x7f545fbed5d0>, "
+      "ok": true,
+      "read": 10,
+      "kept": 0
     },
     {
       "key": "cnnse-199",
       "org": "충청남도논산계룡교육지원청",
       "region": "충남·계룡",
       "url": "https://www.cnnse.go.kr/home/board/brdList.do?menu_cd=000199",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnnse.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cnnse.go.kr', port=443) at 0x7f545fc3f290>, "
+      "ok": true,
+      "read": 10,
+      "kept": 4
     },
     {
       "key": "chungnam-notice",
       "org": "충청남도청",
       "region": "충남·계룡",
       "url": "https://www.chungnam.go.kr/cnportal/bbs/B0000250/list.do?menuNo=500452",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.chungnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chungnam.go.kr', port=443) at 0x7f545fc3d"
+      "ok": true,
+      "read": 10,
+      "kept": 0
     },
     {
       "key": "chungnam-gosi",
       "org": "충청남도청",
       "region": "충남·계룡",
       "url": "https://www.chungnam.go.kr/cnportal/province/province/list.do?menuNo=500487",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "ConnectTimeout: HTTPSConnectionPool(host='www.chungnam.go.kr', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.chungnam.go.kr', port=443) at 0x7f545fc3f"
+      "ok": true,
+      "read": 10,
+      "kept": 0
     },
     {
       "key": "cne",
@@ -130,30 +127,27 @@
       "org": "충남평생교육정보시스템",
       "region": "충남·계룡",
       "url": "https://www.cnall.or.kr/lecture/lectureList.do?searchTab=ING&targetCd=D",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 60초 안에 끝나지 않음"
+      "ok": true,
+      "read": 20,
+      "kept": 20
     },
     {
       "key": "cnall-middle",
       "org": "충남평생교육정보시스템",
       "region": "충남·계룡",
       "url": "https://www.cnall.or.kr/lecture/lectureList.do?searchTab=ING&targetCd=E",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 4,
+      "kept": 4
     },
     {
       "key": "cnall-notice",
       "org": "충남평생교육정보시스템",
       "region": "충남·계룡",
       "url": "https://www.cnall.or.kr/bbs/101/bbsPostList.do",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 20,
+      "kept": 18
     },
     {
       "key": "cnse",
@@ -163,7 +157,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cnse.or.kr/main/main.action"
     },
     {
       "key": "cnstc",
@@ -173,7 +167,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cnstc.or.kr/main/index.action"
     },
     {
       "key": "cnis",
@@ -183,7 +177,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.cnis.go.kr/index.action"
     },
     {
       "key": "chungmoo",
@@ -193,7 +187,7 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.chungmoo-ei.or.kr/main/main.action"
     },
     {
       "key": "clehrd",
@@ -203,57 +197,53 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "blocked": true,
+      "error": "robots.txt가 자동 수집을 허용하지 않음"
     },
     {
       "key": "pass-activity",
       "org": "충청남도청소년활동진흥센터",
       "region": "충남·계룡",
       "url": "https://cn.pass.or.kr/board.es?mid=a21201030000&bid=0039",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 10,
+      "kept": 3
     },
     {
       "key": "pass-counsel",
       "org": "충청남도청소년상담복지센터",
       "region": "충남·계룡",
       "url": "https://cn.pass.or.kr/board.es?mid=a21201020000&bid=0038",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 10,
+      "kept": 0
     },
     {
       "key": "science",
       "org": "국립중앙과학관",
       "region": "대전",
       "url": "https://www.science.go.kr/mps/0/bbs/163/moveBbsNttList.do",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 12,
+      "kept": 12
     },
     {
       "key": "dsecc",
       "org": "대전학생교육문화원",
       "region": "대전",
       "url": "https://dsecc.djsch.kr/djsecc/main.do",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 10,
+      "kept": 5
     },
     {
       "key": "seogu-notice",
       "org": "대전 서구청",
       "region": "대전",
       "url": "https://www.seogu.go.kr/bbs/BBSMSTR_000000000238/list.do",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 20,
+      "kept": 0
     },
     {
       "key": "seogu-exp",
@@ -263,47 +253,43 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "error": "ValueError: 목록에서 공고를 찾지 못함 (게시판 구조 변경 가능)"
     },
     {
       "key": "kriss",
       "org": "한국표준과학연구원",
       "region": "대전",
       "url": "https://www.kriss.re.kr/board.es?mid=a10503000000&bid=0002",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 13,
+      "kept": 1
     },
     {
       "key": "kaeri",
       "org": "한국원자력연구원",
       "region": "대전",
       "url": "https://www.kaeri.re.kr/board?menuId=MENU00332",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 10,
+      "kept": 2
     },
     {
       "key": "kribb",
       "org": "한국생명공학연구원",
       "region": "대전",
       "url": "https://www.kribb.re.kr/kor/sub03/sub03_01_01.jsp",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 10,
+      "kept": 0
     },
     {
       "key": "kaist",
       "org": "KAIST",
       "region": "대전",
       "url": "https://www.kaist.ac.kr/kr/html/footer/0823.html",
-      "ok": false,
-      "read": 0,
-      "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "ok": true,
+      "read": 15,
+      "kept": 1
     },
     {
       "key": "daejeon",
@@ -313,7 +299,8 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "blocked": true,
+      "error": "robots.txt가 자동 수집을 허용하지 않음"
     },
     {
       "key": "dje",
@@ -323,7 +310,8 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "blocked": true,
+      "error": "robots.txt가 자동 수집을 허용하지 않음"
     },
     {
       "key": "desre",
@@ -333,7 +321,8 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "blocked": true,
+      "error": "robots.txt가 자동 수집을 허용하지 않음"
     },
     {
       "key": "ulibrary",
@@ -343,10 +332,22 @@
       "ok": false,
       "read": 0,
       "kept": 0,
-      "error": "TimeoutError: 전체 수집 시간이 끝나 이번에는 건너뜀 (지난 공고 유지)"
+      "blocked": true,
+      "error": "robots.txt가 자동 수집을 허용하지 않음"
     }
   ],
   "notices": [
+    {
+      "id": "science-1940a60e7064",
+      "title": "2027 이야기로 만나는 전통 과학기술 팝업북 클래스 「조선의 시계・군사무기」체험행사 안내",
+      "org": "국립중앙과학관",
+      "region": "대전",
+      "scope": "",
+      "date": "",
+      "url": "https://www.science.go.kr/mps/0/bbs/163/moveBbsNttDetail.do?nttSn=50412",
+      "firstSeen": "2026-12-26",
+      "grades": []
+    },
     {
       "id": "chsl-150842806d94",
       "title": "2027 학생연주단 단원 선발 공고",
@@ -370,6 +371,21 @@
       "grades": []
     },
     {
+      "id": "cnnse-199-636113619613",
+      "title": "2027학년도 중학교 입학배정 전산추첨 공고",
+      "org": "충청남도논산계룡교육지원청",
+      "region": "충남·계룡",
+      "scope": "계룡시",
+      "date": "2026-12-23",
+      "url": "https://www.cnnse.go.kr/home/board/brdDetail.do?menu_cd=000199&num=283810",
+      "firstSeen": "2026-12-26",
+      "grades": [
+        "중1",
+        "중2",
+        "중3"
+      ]
+    },
+    {
       "id": "cle-d7eb2825a9ce",
       "title": "2027년 겨울방학 독서교실 수강생 모집",
       "org": "충청남도교육청평생교육원",
@@ -381,14 +397,47 @@
       "grades": []
     },
     {
-      "id": "kriss-ceb9a72afa82",
-      "title": "[공모전 안내] 2027 KRISS 60초 숏폼 공모전 「측정으로 소개해요」 개최",
-      "org": "한국표준과학연구원",
-      "region": "대전",
-      "scope": "",
-      "date": "",
-      "url": "https://www.kriss.re.kr/board.es?mid=a10503000000&bid=0002&act=view&list_no=63973&nPage=1",
+      "id": "cnall-elementary-d6e0737ef137",
+      "title": "[겨울방학 1~2학년] 책 읽는 꼬마 로봇 과학자 Ⅱ",
+      "org": "공주도서관 (공주)",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-22",
+      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39042",
       "firstSeen": "2026-12-18",
+      "grades": []
+    },
+    {
+      "id": "cnall-elementary-c4d56bdc335a",
+      "title": "[겨울방학 3~4학년] 책 읽는 미래 AI 로봇 과학자",
+      "org": "공주도서관 (공주)",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-22",
+      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39043",
+      "firstSeen": "2026-12-18",
+      "grades": []
+    },
+    {
+      "id": "cnall-elementary-0fbd38017b8c",
+      "title": "[겨울방학 1~2학년] 책 읽는 꼬마 로봇 과학자Ⅰ",
+      "org": "공주도서관 (공주)",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-22",
+      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39041",
+      "firstSeen": "2026-12-18",
+      "grades": []
+    },
+    {
+      "id": "cnnse-199-69a38fb0708a",
+      "title": "2027학년도 충청남도논산계룡교육지원청 영재교육대상자 추가 모집 안내",
+      "org": "충청남도논산계룡교육지원청",
+      "region": "충남·계룡",
+      "scope": "계룡시",
+      "date": "2026-12-21",
+      "url": "https://www.cnnse.go.kr/home/board/brdDetail.do?menu_cd=000199&num=283797",
+      "firstSeen": "2026-12-26",
       "grades": []
     },
     {
@@ -397,7 +446,7 @@
       "org": "서부평생교육원 (서산)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39002",
       "firstSeen": "2026-12-18",
       "grades": []
@@ -408,7 +457,7 @@
       "org": "서부평생교육원 (서산)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=38968",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -426,7 +475,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39040",
       "firstSeen": "2026-12-18",
       "grades": []
@@ -437,7 +486,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39057",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -448,41 +497,17 @@
       ]
     },
     {
-      "id": "cnall-elementary-d6e0737ef137",
-      "title": "[겨울방학 1~2학년] 책 읽는 꼬마 로봇 과학자 Ⅱ",
-      "org": "공주도서관 (공주)",
-      "region": "충남·계룡",
-      "scope": "충남 전체",
-      "date": "",
-      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39042",
-      "firstSeen": "2026-12-18",
-      "grades": []
-    },
-    {
-      "id": "cnall-elementary-cb86ea162d96",
-      "title": "[2027겨울방학/ 초등4~6학년 ] 내 손으로 만드는 명화 이야기",
+      "id": "cnall-elementary-c6b0c2732fe2",
+      "title": "[2027겨울방학/ 2014,2015,2016년생 ] 내 손으로 만드는 명화 이야기",
       "org": "성환도서관 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39048",
-      "firstSeen": "2026-12-18",
+      "firstSeen": "2026-12-26",
       "grades": [
-        "초4",
-        "초5",
-        "초6"
+        "초4"
       ]
-    },
-    {
-      "id": "cnall-elementary-c4d56bdc335a",
-      "title": "[겨울방학 3~4학년] 책 읽는 미래 AI 로봇 과학자",
-      "org": "공주도서관 (공주)",
-      "region": "충남·계룡",
-      "scope": "충남 전체",
-      "date": "",
-      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39043",
-      "firstSeen": "2026-12-18",
-      "grades": []
     },
     {
       "id": "cnall-elementary-b650a8d3a207",
@@ -490,7 +515,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39044",
       "firstSeen": "2026-12-18",
       "grades": []
@@ -501,7 +526,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39055",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -519,7 +544,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39054",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -535,7 +560,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39058",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -551,7 +576,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39050",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -569,7 +594,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39053",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -587,7 +612,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39052",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -600,12 +625,46 @@
       ]
     },
     {
+      "id": "cnall-elementary-5f498e59bc11",
+      "title": "[2027겨울방학/ 2017,2018,2019년생 ] 책 속에서 찾은 신기한 과학(신청마감)",
+      "org": "성환도서관 (천안)",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-21",
+      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39047",
+      "firstSeen": "2026-12-26",
+      "grades": [
+        "초1"
+      ]
+    },
+    {
+      "id": "cnall-elementary-51cc4d6cbf8c",
+      "title": "[2027겨울방학/ 2019,2020,2021년생 ] 이상한 나라의 앨리스 뮤지컬",
+      "org": "성환도서관 (천안)",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-21",
+      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39046",
+      "firstSeen": "2026-12-26",
+      "grades": [
+        "초1",
+        "초2",
+        "초3",
+        "초4",
+        "초5",
+        "초6",
+        "중1",
+        "중2",
+        "중3"
+      ]
+    },
+    {
       "id": "cnall-elementary-3ffda960528c",
       "title": "2027년 겨울방학 특강 프로그램(어반스케치)초3~6",
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39056",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -621,7 +680,7 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39051",
       "firstSeen": "2026-12-18",
       "grades": [
@@ -639,11 +698,66 @@
       "org": "평생교육원 (천안)",
       "region": "충남·계룡",
       "scope": "충남 전체",
-      "date": "",
+      "date": "2026-12-21",
       "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39059",
       "firstSeen": "2026-12-18",
       "grades": [
         "초3",
+        "초4",
+        "초5",
+        "초6"
+      ]
+    },
+    {
+      "id": "cnall-elementary-1a0c6b03aacd",
+      "title": "2027년 겨울방학 특강 프로그램(도예)초1~6",
+      "org": "평생교육원 (천안)",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-21",
+      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39049",
+      "firstSeen": "2026-12-18",
+      "grades": [
+        "초1",
+        "초2",
+        "초3",
+        "초4",
+        "초5",
+        "초6"
+      ]
+    },
+    {
+      "id": "kriss-ceb9a72afa82",
+      "title": "[공모전 안내] 2027 KRISS 60초 숏폼 공모전 「측정으로 소개해요」 개최",
+      "org": "한국표준과학연구원",
+      "region": "대전",
+      "scope": "",
+      "date": "",
+      "url": "https://www.kriss.re.kr/board.es?mid=a10503000000&bid=0002&act=view&list_no=63973&nPage=1",
+      "firstSeen": "2026-12-18",
+      "grades": []
+    },
+    {
+      "id": "cnall-notice-db6d5257a43e",
+      "title": "2027년 상반기 평생교육프로그램 신규강좌 제안 공고",
+      "org": "충남평생교육정보시스템",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "2026-12-18",
+      "url": "https://www.cnall.or.kr/bbs/101/bbsPostList.do",
+      "firstSeen": "2026-12-26",
+      "grades": []
+    },
+    {
+      "id": "cnall-elementary-cb86ea162d96",
+      "title": "[2027겨울방학/ 초등4~6학년 ] 내 손으로 만드는 명화 이야기",
+      "org": "성환도서관 (천안)",
+      "region": "충남·계룡",
+      "scope": "충남 전체",
+      "date": "",
+      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39048",
+      "firstSeen": "2026-12-18",
+      "grades": [
         "초4",
         "초5",
         "초6"
@@ -663,35 +777,6 @@
         "초2",
         "초3"
       ]
-    },
-    {
-      "id": "cnall-elementary-1a0c6b03aacd",
-      "title": "2027년 겨울방학 특강 프로그램(도예)초1~6",
-      "org": "평생교육원 (천안)",
-      "region": "충남·계룡",
-      "scope": "충남 전체",
-      "date": "",
-      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39049",
-      "firstSeen": "2026-12-18",
-      "grades": [
-        "초1",
-        "초2",
-        "초3",
-        "초4",
-        "초5",
-        "초6"
-      ]
-    },
-    {
-      "id": "cnall-elementary-0fbd38017b8c",
-      "title": "[겨울방학 1~2학년] 책 읽는 꼬마 로봇 과학자Ⅰ",
-      "org": "공주도서관 (공주)",
-      "region": "충남·계룡",
-      "scope": "충남 전체",
-      "date": "",
-      "url": "https://www.cnall.or.kr/lecture/lectureDetail.do?lectureIdx=39041",
-      "firstSeen": "2026-12-18",
-      "grades": []
     },
     {
       "id": "icec-8c3554202c6b",
